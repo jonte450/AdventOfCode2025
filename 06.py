@@ -10,6 +10,7 @@ def compute_celphod_problem(cal):
     total_sum = 0
     for c in range(numCols):
         colValues = [rows[r][c] for r in range(4)]
+        print(colValues);
         if operators[c] == '+':
             total_sum = sum(colValues) + total_sum;
         elif operators[c] == '*':
